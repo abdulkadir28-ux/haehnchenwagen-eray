@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Hähnchenwagen by Eray – Ihr mobiler Hähnchengrillwagen für Parties, Firmenfeiern und Hochzeiten. Frisch vom Spieß, direkt zu Ihrem Event.">
   <title>Hähnchenwagen by Eray – Grillhähnchen & Partyservice</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="bilder/hahnchengrill-logo-dark-1024.png">
+  <link rel="icon" href="bilder/logo-eray-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="bilder/logo-eray-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Playfair+Display+SC:wght@400;700&display=swap" rel="stylesheet">
@@ -118,7 +118,9 @@
       display: flex; align-items: center; justify-content: space-between;
     }
     .nav-logo { display: flex; align-items: center; gap: 0.65rem; }
-    .nav-logo-icon { width: 120px; height: 120px; flex-shrink: 0; }
+    .nav-logo-icon { width: 56px; height: 56px; flex-shrink: 0; border-radius: 50%; filter: drop-shadow(0 3px 10px rgba(0,0,0,0.4)); transition: transform var(--t); }
+    .nav-logo:hover .nav-logo-icon { transform: rotate(-8deg) scale(1.05); }
+    @media (max-width: 520px) { .nav-logo-icon { width: 46px; height: 46px; } }
     .nav-logo-text { font-family: 'Playfair Display SC', serif; font-size: 1.15rem; color: var(--white); }
     .nav-logo-text em { color: var(--orange); font-style: normal; }
     .nav-by { font-family: 'Karla', sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; color: var(--cream-muted); text-transform: uppercase; }
@@ -570,6 +572,7 @@
     ========================================= */
     footer { background: var(--dark); border-top: 1px solid rgba(244,140,6,0.1); padding: 3.5rem 0 2rem; }
     .footer-top { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 3rem; margin-bottom: 2.75rem; }
+    .footer-logo { width: 96px; height: 96px; margin-bottom: 1rem; filter: drop-shadow(0 4px 14px rgba(0,0,0,0.45)); }
     .footer-brand .logo-text { font-family: 'Playfair Display SC', serif; font-size: 1.3rem; color: var(--white); display: block; margin-bottom: 0.2rem; }
     .footer-brand .logo-text em { color: var(--orange); font-style: normal; }
     .footer-brand .logo-by { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-light); display: block; margin-bottom: 1rem; }
@@ -659,6 +662,7 @@
     <nav class="nav" id="navbar" aria-label="Hauptnavigation">
       <div class="nav-inner">
         <a href="#hero" class="nav-logo" aria-label="Hähnchenwagen by Eray – Startseite">
+          <img class="nav-logo-icon" src="bilder/logo-eray.webp" alt="" width="56" height="56" decoding="async">
           <div>
             <div class="nav-logo-text">Hähnchenwagen</div>
             <div class="nav-by">by Eray</div>
@@ -1042,7 +1046,7 @@
                 </div>
                 <div>
                   <div class="contact-item-label">Erreichbarkeit</div>
-                  <div class="contact-item-value">Mo – Sa, 9:00 – 18:00 Uhr</div>
+                  <div class="contact-item-value">Mo – Sa, 10:00 – 19:30 Uhr</div>
                 </div>
               </div>
             </div>
@@ -1129,6 +1133,7 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
+          <img class="footer-logo" src="bilder/logo-eray.webp" alt="Logo Hähnchengrill by Eray" width="96" height="96" loading="lazy" decoding="async">
           <span class="logo-text">Hähnchenwagen</span>
           <span class="logo-by">by Eray</span>
           <p>Ihr mobiler Hähnchengrillwagen für Parties, Events und Catering – frisch, knusprig und unvergesslich lecker.</p>
@@ -1151,7 +1156,7 @@
           <ul>
             <li><a href="tel:+4917690230747">0176 90230747</a></li>
             <li><a href="mailto:grillhaehnchen.eray@gmail.com">grillhaehnchen.eray@gmail.com</a></li>
-            <li><span>Mo – Sa, 9 – 18 Uhr</span></li>
+            <li><span>Mo – Sa, 10 – 19:30 Uhr</span></li>
           </ul>
         </div>
       </div>
